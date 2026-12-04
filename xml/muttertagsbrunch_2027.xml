@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE muttertagsbrunch_2027 SYSTEM "muttertagsbrunch_2027.dtd">
 
 <muttertagsbrunch_2027>
- <anmeldung>
-  <kontaktdaten>
-   <vorname></vorname>
-   <nachname></nachname>
-   <mailadresse></mailadresse>
-   <mobile></mobile>
-   <anzahl_personen></anzahl_personen>
-   <bemerkungen></bemerkungen>
-  </kontaktdaten>
- </anmeldung>
+
+    <anmeldung>
+        <vorname>Max</vorname>
+        <nachname>Muster</nachname>
+        <mailadresse>max@example.com</mailadresse>
+        <mobile>0791234567</mobile>
+        <anzahl_personen>2</anzahl_personen>
+        <bemerkungen>Vegetarisches Essen</bemerkungen>
+    </anmeldung>
+
 </muttertagsbrunch_2027>

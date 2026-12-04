@@ -1,33 +1,149 @@
-<!DOCTYPE HTML>
+
+<!DOCTYPE html>
 <html lang="de">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Kommentar: Dies ist der Header -->
-<meta charset="UTF-8">
-<meta name ="author" content="Sarah Heers, Laura Reusser">
-<meta name ="description" content="Webauftritt">
-<meta name ="keywords" content="Homepage, HTML, WWW, WINF, IW">
-<meta name ="date" content="09.10.2026">
-<meta name ="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anmeldung Gartenbrunch 2027</title>
 
-<title>Unsere Garten-Website</title>
-
-  <link rel="stylesheet" href="css/style.css">
-
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
 
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="../index.html">Über uns</a>
+            <a href="gaertnerei.html">Gärtnerei</a>
+            <a href="gartenbrunch.html">Gartenbrunch</a>
+        </nav>
+    </header>
 
-<header>
-<nav>
-<a href="../index.html">Über uns</a>
-<a href="pages/gaertnerei.html">Gärtnerei</a>
-<a href="pages/gartenbrunch.html">Gartenbrunch</a>
-</nav>
-</header>
+
+    <!-- Hauptinhalt -->
+    <main>
+
+        <h1>Anmeldung zum Gartenbrunch</h1>
+
+        <h3>Nächster Event:</h3>
+
+        <h2>Muttertagsbrunch 2027</h2>
 
 
-<h1>Gartenbrunch</h1>
+        <!-- Anmeldeformular -->
+        <form action="#" method="post">
+
+            <!-- Vorname -->
+            <label for="vorname">Vorname</label>
+            <input
+                type="text"
+                id="vorname"
+                name="vorname"
+                required
+            >
+
+            <br><br>
+
+            <!-- Nachname -->
+            <label for="nachname">Nachname</label>
+            <input
+                type="text"
+                id="nachname"
+                name="nachname"
+                required
+            >
+
+            <br><br>
+
+            <!-- Mailadresse -->
+            <label for="mailadresse">Mailadresse</label>
+            <input
+                type="email"
+                id="mailadresse"
+                name="mailadresse"
+                required
+            >
+
+            <br><br>
+
+            <!-- Mobile -->
+            <label for="mobile">Mobile</label>
+            <input
+                type="tel"
+                id="mobile"
+                name="mobile"
+                required
+            >
+
+            <br><br>
+
+            <!-- Anzahl Personen: Dropdown -->
+            <label for="anzahl_personen">Anzahl Personen</label>
+
+            <select
+                id="anzahl_personen"
+                name="anzahl_personen"
+                required
+            >
+
+                <option value="">Bitte auswählen</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 Personen</option>
+                <option value="3">3 Personen</option>
+                <option value="4">4 Personen</option>
+                <option value="5">5 Personen</option>
+                <option value="6">6 Personen</option>
+                <option value="7">7 Personen</option>
+                <option value="8">8 Personen</option>
+                <option value="9">9 Personen</option>
+                <option value="10">10 Personen</option>
+
+            </select>
+
+            <br><br>
+
+            <!-- Bemerkungen -->
+            <label for="bemerkungen">Bemerkungen</label>
+
+            <textarea
+                id="bemerkungen"
+                name="bemerkungen"
+                rows="4"
+            ></textarea>
+
+            <br><br>
+
+            <!-- Absenden -->
+            <button type="submit">
+                Anmeldung absenden
+            </button>
+
+        </form>
+
+    </main>
+
+
+    <!-- Fusszeile -->
+    <footer>
+
+        <div class="footer-left">
+            Impressum
+        </div>
+
+        <div class="footer-center">
+        </div>
+
+        <div class="footer-right">
+            <a href="mailto:reusser.laura@gmail.com">
+                reusser.laura@gmail.com
+            </a>
+        </div>
+
+    </footer>
 
 </body>
+
+</html>
