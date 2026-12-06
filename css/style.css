@@ -5,6 +5,12 @@ body {
 
 }
 
+h1 {
+    font-family: Calibri, sans-serif;
+    font-size: xxx-large;
+    color: #233d00;
+}
+
 h2 {
     font-family: Calibri, sans-serif;
     font-size: xx-large;
