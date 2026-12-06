@@ -44,100 +44,87 @@
 
 
         <!-- Anmeldeformular -->
+                <div class="c2">
+
+        <!-- Linke Spalte: Anmeldeformular -->
+        <div class="web-spalte-left">
         <form action="#" method="post">
 
-            <!-- Vorname -->
-            <label for="vorname">Vorname</label>
-            <input
-                type="text"
-                id="vorname"
-                name="vorname"
-                required
-            >
+            <!-- Unsichtbare Tabelle: Spalte 1 = Beschriftungen, Spalte 2 = Felder -->
+            <table style="border-collapse: collapse;">
 
-            <br><br>
+                <!-- Vorname -->
+                <tr>
+                    <td style="padding: 8px 20px 8px 0;"><label for="vorname">Vorname</label></td>
+                    <td style="padding: 8px 0;"><input type="text" id="vorname" name="vorname" required></td>
+                </tr>
 
-            <!-- Nachname -->
-            <label for="nachname">Nachname</label>
-            <input
-                type="text"
-                id="nachname"
-                name="nachname"
-                required
-            >
+                <!-- Nachname -->
+                <tr>
+                    <td style="padding: 8px 20px 8px 0;"><label for="nachname">Nachname</label></td>
+                    <td style="padding: 8px 0;"><input type="text" id="nachname" name="nachname" required></td>
+                </tr>
 
-            <br><br>
+                <!-- Mailadresse -->
+                <tr>
+                    <td style="padding: 8px 20px 8px 0;"><label for="mailadresse">Mailadresse</label></td>
+                    <td style="padding: 8px 0;"><input type="email" id="mailadresse" name="mailadresse" required></td>
+                </tr>
 
-            <!-- Mailadresse -->
-            <label for="mailadresse">Mailadresse</label>
-            <input
-                type="email"
-                id="mailadresse"
-                name="mailadresse"
-                required
-            >
+                <!-- Mobile -->
+                <tr>
+                    <td style="padding: 8px 20px 8px 0;"><label for="mobile">Mobile</label></td>
+                    <td style="padding: 8px 0;"><input type="tel" id="mobile" name="mobile" required></td>
+                </tr>
 
-            <br><br>
+                <!-- Anzahl Personen: Dropdown -->
+                <tr>
+                    <td style="padding: 8px 20px 8px 0;"><label for="anzahl_personen">Anzahl Personen</label></td>
+                    <td style="padding: 8px 0;">
+                        <select id="anzahl_personen" name="anzahl_personen" required>
+                            <option value="">Bitte auswählen</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 Personen</option>
+                            <option value="3">3 Personen</option>
+                            <option value="4">4 Personen</option>
+                            <option value="5">5 Personen</option>
+                            <option value="6">6 Personen</option>
+                            <option value="7">7 Personen</option>
+                            <option value="8">8 Personen</option>
+                            <option value="9">9 Personen</option>
+                            <option value="10">10 Personen</option>
+                        </select>
+                    </td>
+                </tr>
 
-            <!-- Mobile -->
-            <label for="mobile">Mobile</label>
-            <input
-                type="tel"
-                id="mobile"
-                name="mobile"
-                required
-            >
+                <!-- Bemerkungen (Beschriftung oben ausgerichtet) -->
+                <tr>
+                    <td style="padding: 8px 20px 8px 0; vertical-align: top;"><label for="bemerkungen">Bemerkungen</label></td>
+                    <td style="padding: 8px 0;"><textarea id="bemerkungen" name="bemerkungen" rows="4"></textarea></td>
+                </tr>
 
-            <br><br>
+                <!-- Absenden (erste Zelle leer, damit der Knopf auch eingerückt ist) -->
+                <tr>
+                    <td></td>
+                    <td style="padding: 8px 0;"><button type="submit">Anmeldung absenden</button></td>
+                </tr>
 
-            <!-- Anzahl Personen: Dropdown -->
-            <label for="anzahl_personen">Anzahl Personen</label>
-
-            <select
-                id="anzahl_personen"
-                name="anzahl_personen"
-                required
-            >
-
-                <option value="">Bitte auswählen</option>
-                <option value="1">1 Person</option>
-                <option value="2">2 Personen</option>
-                <option value="3">3 Personen</option>
-                <option value="4">4 Personen</option>
-                <option value="5">5 Personen</option>
-                <option value="6">6 Personen</option>
-                <option value="7">7 Personen</option>
-                <option value="8">8 Personen</option>
-                <option value="9">9 Personen</option>
-                <option value="10">10 Personen</option>
-
-            </select>
-
-            <br><br>
-
-            <!-- Bemerkungen -->
-            <label for="bemerkungen">Bemerkungen</label>
-
-            <textarea
-                id="bemerkungen"
-                name="bemerkungen"
-                rows="4"
-            ></textarea>
-
-            <br><br>
-
-            <!-- Absenden -->
-            <button type="submit">
-                Anmeldung absenden
-            </button>
+            </table>
 
         </form>
+                </div>
+
+        <!-- Rechte Spalte: Bild -->
+        <div class="web-spalte-left">
+            <img src="../images/Brunch.png" alt="Gartenbrunch">
+        </div>
+
+        </div>
 
     </main>
 
 
    <!-- ENDE WEB-BLOCK -->
-</main>
 
 
 <footer id="footer">
