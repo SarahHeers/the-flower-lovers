@@ -72,6 +72,9 @@ header {
   padding: 10px;
   color: white;
   background-color: #1e3a2b;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 
 /* Navigation nebeneinander */
