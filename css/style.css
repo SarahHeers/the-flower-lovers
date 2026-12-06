@@ -250,3 +250,46 @@ body {
 main {
     flex: 1;
 }
+
+
+/* Lieblingsblumen nebeneinander darstellen */
+
+.lieblingsblumen {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    width: 100%;
+    align-items: start;
+}
+
+.blumen-spalte {
+    min-width: 0;
+    width: 100%;
+}
+
+.blumen-spalte img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 30px;
+}
+
+.blumen-spalte h2 {
+    color: #233d00;
+    margin-bottom: 40px;
+}
+
+.blumen-spalte p {
+    color: #233d00;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* Responsive Design für Smartphones */
+@media screen and (max-width: 600px) {
+
+    .lieblingsblumen {
+        grid-template-columns: 1fr;
+    }
+
+}
