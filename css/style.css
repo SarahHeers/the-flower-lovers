@@ -307,9 +307,8 @@ main {
 .personen-spalte {
     flex: 1;
     padding: 20px;
-    border: 1px solid #1e3a2b;
-    border-radius: 10px;
-    background-color: #f5f5f0;
+    border: none;
+    background-color: transparent;
 }
 
 /* Bilder */
