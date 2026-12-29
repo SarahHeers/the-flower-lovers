@@ -326,3 +326,151 @@ main {
     }
 
 }
+
+/* ======================================== */
+/* Saat- und Pflanzliste                     */
+/* ======================================== */
+
+.pflanzliste {
+    width: 85%;
+    color: #233d00;
+}
+
+/* Abstand zwischen den Bereichen */
+
+.pflanzliste section {
+    margin-bottom: 40px;
+}
+
+/* Eingabeformular */
+
+.pflanzformular {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+/* Einzelne Eingabefelder */
+
+.pflanzfeld {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    gap: 8px;
+}
+
+/* Beschriftung */
+
+.pflanzfeld label {
+    font-weight: bold;
+}
+
+/* Textfelder und Dropdown-Menüs */
+
+.pflanzfeld input,
+.pflanzfeld select {
+    width: 100%;
+    padding: 12px;
+    font-family: Calibri, sans-serif;
+    font-size: 16px;
+    border: 1px solid #9db19d;
+    border-radius: 5px;
+    background-color: white;
+}
+
+/* Button */
+
+.pflanzformular button {
+    padding: 12px 20px;
+    background-color: #1e3a2b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-family: Calibri, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.pflanzformular button:hover {
+    background-color: #345c43;
+}
+
+.pflanzformular button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Tabellencontainer */
+
+.pflanztabelle-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Tabelle */
+
+.pflanztabelle {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Tabellenzellen */
+
+.pflanztabelle th,
+.pflanztabelle td {
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #9db19d;
+}
+
+/* Tabellenüberschrift */
+
+.pflanztabelle th {
+    background-color: #1e3a2b;
+    color: white;
+}
+
+/* Abwechselnde Hintergrundfarben */
+
+.pflanztabelle tbody tr:nth-child(odd) {
+    background-color: #f5f8f5;
+}
+
+.pflanztabelle tbody tr:nth-child(even) {
+    background-color: #e4eee4;
+}
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+
+    .pflanzliste {
+        width: 100%;
+    }
+
+    .pflanzliste h1 {
+        font-size: 32px;
+    }
+
+    .pflanzformular {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .pflanzformular button {
+        width: 100%;
+    }
+
+    .pflanztabelle th,
+    .pflanztabelle td {
+        padding: 10px;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+}

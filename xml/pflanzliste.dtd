@@ -1,0 +1,5 @@
+<!ELEMENT pflanzliste (pflanze*)>
+<!ELEMENT pflanze (name, aussaat, ernte)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT aussaat (#PCDATA)>
+<!ELEMENT ernte (#PCDATA)>

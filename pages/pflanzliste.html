@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Sarah Heers, Laura Reusser">
+    <meta name="description" content="Unsere Saat- und Pflanzliste">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Unsere Pflanzliste</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+        <nav>
+            <a href="../index.html">Über uns</a>
+            <a href="gaertnerei.html">Gärtnerei</a>
+            <a href="gartenbrunch.html">Gartenbrunch</a>
+            <a href="pflanzliste.html" style="text-decoration: underline;">Pflanzliste</a>
+        </nav>
+    </header>
+
+    <main class="pflanzliste">
+
+        <h1>Unsere Saat- und Pflanzliste</h1>
+
+        <p>
+            Hier findest du eine Übersicht über unsere Pflanzen
+            und ihre Aussaat- und Erntezeiten.
+            Ergänze die Liste mit deinen eigenen Pflanzen.
+        </p>
+
+        <!-- Eingabeformular -->
+
+        <section>
+
+            <h2>Neue Pflanze hinzufügen</h2>
+
+            <form class="pflanzformular"
+                  action="../cgi-bin/speichern.cgi"
+                  method="post">
+
+                <div class="pflanzfeld">
+                    <label for="name">Pflanzenname:</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="z. B. Radieschen" required>
+                </div>
+
+                <div class="pflanzfeld">
+                    <label for="aussaat">Aussaatmonat:</label>
+                    <select id="aussaat" name="aussaat" required>
+                        <option value="">Bitte auswählen</option>
+                        <option>Januar</option>
+                        <option>Februar</option>
+                        <option>März</option>
+                        <option>April</option>
+                        <option>Mai</option>
+                        <option>Juni</option>
+                        <option>Juli</option>
+                        <option>August</option>
+                        <option>September</option>
+                        <option>Oktober</option>
+                        <option>November</option>
+                        <option>Dezember</option>
+                    </select>
+                </div>
+
+                <div class="pflanzfeld">
+                    <label for="ernte">Erntemonat:</label>
+                    <select id="ernte" name="ernte" required>
+                        <option value="">Bitte auswählen</option>
+                        <option>Januar</option>
+                        <option>Februar</option>
+                        <option>März</option>
+                        <option>April</option>
+                        <option>Mai</option>
+                        <option>Juni</option>
+                        <option>Juli</option>
+                        <option>August</option>
+                        <option>September</option>
+                        <option>Oktober</option>
+                        <option>November</option>
+                        <option>Dezember</option>
+                    </select>
+                </div>
+
+                <button type="submit" disabled>
+                    Pflanze hinzufügen
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Pflanzentabelle -->
+
+        <section>
+
+            <h2>Unsere Pflanzen</h2>
+
+            <div class="pflanztabelle-container">
+
+                <table class="pflanztabelle">
+
+                    <thead>
+                        <tr>
+                            <th>Pflanze</th>
+                            <th>Aussaat</th>
+                            <th>Ernte</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Karotten</td>
+                            <td>März</td>
+                            <td>Juli</td>
+                        </tr>
+
+                        <tr>
+                            <td>Tomaten</td>
+                            <td>März</td>
+                            <td>Juli</td>
+                        </tr>
+
+                        <tr>
+                            <td>Salat</td>
+                            <td>April</td>
+                            <td>Juni</td>
+                        </tr>
+
+                        <tr>
+                            <td>Gurken</td>
+                            <td>April</td>
+                            <td>August</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Fusszeile -->
+
+    <footer id="footer">
+
+        <div class="footer-left">
+            <p>© 2026 Sarah Heers, Laura Reusser</p>
+        </div>
+
+        <div class="footer-right">
+            <p>Kontakt:
+                <a href="mailto:reusser.laura@gmail.com">
+                    reusser.laura@gmail.com
+                </a>
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

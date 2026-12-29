@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pflanzliste SYSTEM "pflanzliste.dtd">
+
+<pflanzliste>
+    <pflanze>
+        <name>Karotten</name>
+        <aussaat>März</aussaat>
+        <ernte>Juli</ernte>
+    </pflanze>
+
+    <pflanze>
+        <name>Tomaten</name>
+        <aussaat>März</aussaat>
+        <ernte>Juli</ernte>
+    </pflanze>
+
+    <pflanze>
+        <name>Salat</name>
+        <aussaat>April</aussaat>
+        <ernte>Juni</ernte>
+    </pflanze>
+
+    <pflanze>
+        <name>Gurken</name>
+        <aussaat>April</aussaat>
+        <ernte>August</ernte>
+    </pflanze>
+</pflanzliste>
