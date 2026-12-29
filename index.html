@@ -32,118 +32,64 @@
 
 <main>
 
-<!-- NAMENS-BLOCK -->
-<div class="c1">
+<div class="personen-container">
 
-  <div class="web-spalte-left">
-<h2>Sarah Heers</h2>
-</div>
+  <!-- LINKER CONTAINER: SARAH -->
+  <div class="personen-spalte">
 
-<div class="web-spalte-left">
-<h2>Laura Reusser</h2>
-</div>
+    <h2>Sarah Heers</h2>
 
-</div>
-<!-- ENDE NAMENS-BLOCK -->
+    <img src="images/Bild 1_Sarah.png"
+         alt="Porträt von Sarah"
+         class="personen-bild">
 
+    <p><strong>Über mich</strong></p>
+    <p>Ich bin gerne in der Natur. Ich habe Gespür für Detailgenauigkeit.</p>
 
+    <p><strong>Hobby</strong></p>
+    <p>Hausgarten, Radfahren</p>
 
-<!-- BILDER-BLOCK -->
-<div style="display: flex; justify-content: space-between; gap: 30px;">
+    <p><strong>Umfeld</strong></p>
+    <p>VW Käfer Club Zürich</p>
 
-<p style="flex: 1; text-align: left;">
-<img src="images/Bild 1_Sarah.png"
-     style="width: 100%; aspect-ratio: 1200 / 877; object-fit: cover; object-position: top;"
-     alt="Porträt von Sarah">
-</p>
+    <p><strong>Empfehlung im Web</strong></p>
+    <p>Mein Lieblingsmusiker ist
+      <a href="https://www.manillio.com/" target="_blank">
+        Manillio
+      </a>.
+    </p>
 
-<p style="flex: 1; text-align: left;">
-<img src="images/Bild 2_Laura.png"
-     style="width: 100%; aspect-ratio: 1200 / 877; object-fit: cover;"
-     alt="Porträt von Laura"></p>
-</div>
-<!-- ENDE BILDER-BLOCK -->
+  </div>
 
 
+  <!-- RECHTER CONTAINER: LAURA -->
+  <div class="personen-spalte">
 
+    <h2>Laura Reusser</h2>
 
-<!-- ÜBER MICH-BLOCK -->
-<div class="c2">
+    <img src="images/Bild 2_Laura.png"
+         alt="Porträt von Laura"
+         class="personen-bild">
 
-<div class="web-spalte-left">
-<p><strong>Über mich</strong></p> 
-<p>Ich bin gerne in der Natur. Ich habe Gespür für Detailgenauigkeit.</p>
-</div>
+    <p><strong>Über mich</strong></p>
+    <p>Ich bin empathisch. Ich mag Kunst und Kultur.</p>
 
-<div class="web-spalte-left">
-<p><strong>Über mich</strong></p>
-<p>Ich bin empathisch. Ich mag Kunst und Kultur.</p>
-</div>
+    <p><strong>Hobby</strong></p>
+    <p>Schrebergarten, Musik</p>
 
-</div>
-<!-- ENDE ÜBER MICH-BLOCK -->
+    <p><strong>Umfeld</strong></p>
+    <p>Ich bin in einer Grossfamilie mit sechs Geschwistern aufgewachsen.</p>
 
+    <p><strong>Empfehlung im Web</strong></p>
+    <p>Meine Lieblingswebsite ist
+      <a href="https://www.pinterest.com/" target="_blank">
+        Pinterest
+      </a>.
+    </p>
 
-
-<!-- HOBBY-BLOCK -->
-<div class="c2">
-
-<div class="web-spalte-left">
-<p><strong>Hobby</strong></p> 
-<p>Hausgarten, Radfahren</p>
-</div>
-
-<div class="web-spalte-left">
-<p><strong>Hobby</strong></p> 
-<p>Schrebergarten, Musik</p>
-</div>
+  </div>
 
 </div>
-<!-- ENDE HOBBY-BLOCK -->
-
-
-
-<!-- UMFELD-BLOCK -->
-<div class="c2">
-
-<div class="web-spalte-left">
-<p><strong>Umfeld</strong></p>
-<p>VW Käfer Club Zürich</p>
-</div>
-
-<div class="web-spalte-left">
-<p><strong>Umfeld</strong></p>
-<p>Ich bin in einer Grossfamilie mit sechs Geschwister aufgewachsen.</p>
-</div>
-
-</div>
-<!-- ENDE UMFELD-BLOCK -->
-
-
-
-<!-- WEB-BLOCK -->
-<div class="c2">
-
-<div class="web-spalte-left">
-<p><strong>Empfehlung im Web</strong></p>
-<p>Mein Lieblingsmusiker ist <a href="https://www.manillio.com/" target="webfenster" onclick="document.getElementById('webbox').hidden = false;">Manillio</a>.</p></div>
-
-<div class="web-spalte-left">
-<p><strong>Empfehlung im Web</strong></p>
-<p>Meine Lieblingswebsite ist <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest</a>.</p>
-</div>
-
-</div>
-
-<div id="webbox" hidden>
-  <p style="text-align: right;">
-    <button type="button" onclick="document.getElementById('webbox').hidden = true; document.getElementById('webfenster').src = 'about:blank';">✕ Schliessen</button>
-  </p>
-  <iframe id="webfenster" name="webfenster"
-    title="Website von Manillio"
-    style="width: 100%; height: 500px; border: 1px solid #1e3a2b; background-color: white;"></iframe>
-</div>
-<!-- ENDE WEB-BLOCK -->
 </main>
 
 

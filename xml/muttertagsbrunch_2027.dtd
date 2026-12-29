@@ -1,8 +1,5 @@
 <!ELEMENT muttertagsbrunch_2027 (anmeldung*)>
-
-<!ELEMENT anmeldung
-    (vorname, nachname, mailadresse, mobile,
-     anzahl_personen, bemerkungen)>
+<!ELEMENT anmeldung (vorname, nachname, mailadresse, mobile, anzahl_personen, bemerkungen)>
 
 <!ELEMENT vorname (#PCDATA)>
 <!ELEMENT nachname (#PCDATA)>
