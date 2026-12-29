@@ -295,3 +295,35 @@ main {
     }
 
 }
+
+/* Beide Personen nebeneinander */
+.personen-container {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+/* Einzelner Personen-Container */
+.personen-spalte {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #1e3a2b;
+    border-radius: 10px;
+    background-color: #f5f5f0;
+}
+
+/* Bilder */
+.personen-bild {
+    width: 100%;
+    aspect-ratio: 1200 / 877;
+    object-fit: cover;
+}
+
+/* Darstellung auf kleinen Bildschirmen */
+@media (max-width: 700px) {
+
+    .personen-container {
+        flex-direction: column;
+    }
+
+}
