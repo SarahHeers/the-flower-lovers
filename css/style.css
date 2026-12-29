@@ -208,8 +208,9 @@ footer {
     }
 
     header nav {
-        flex-direction: column;
-        gap: 12px;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 20px;
     }
 
     .c1,
